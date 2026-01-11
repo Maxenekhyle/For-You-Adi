@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Surprise Love Letter for Adi</title>
+<style>
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(#a36666, #773838);
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+.page { display: none; text-align: center; width: 100%; padding: 20px; box-sizing: border-box; }
+.page.active { display: block; }
+
+button {
+  padding: 12px 30px; border: none; background: #f7e4e4; color: rgb(22, 22, 22);
+  border-radius: 25px; cursor: pointer; font-size: 15px;
+}
+button:hover { background: #fff7f7; }
+
+.letter-box {
+  max-width: 90%; width: 600px; background: #ffefef; border-radius: 15px;
+  padding: 25px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); margin: auto;
+  animation: pop 1s ease; overflow-y: auto; max-height: 80vh;
+}
+@keyframes pop { 0% { transform: scale(0.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+
+h2 { text-align: center; color: #4e0101; word-break: break-word; }
+p { font-size: 14px; line-height: 1.6; text-align: justify; word-break: break-word; }
+.heart { text-align: center; font-size: 24px; margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<!-- FIRST PAGE -->
+<div class="page active" id="page1">
+  <button id="playBtn">Click Me 💌</button>
+</div>
+
+<!-- SECOND PAGE -->
+<div class="page" id="page2">
+  <div class="letter-box">
+    <h2>Hi Adi!</h2>
+    <p>
+    Happy 2nd Monthsary sa’tin 🤍<br><br>
+    Grabe, hindi ko talaga in-expect na aabot tayo sa ganito. Parang kailan lang, nag-uusap lang tayo sa rp, tapos ngayon celebrating na tayo ng 2nd monthsary natin. Sobrang unexpected lahat, pero sobrang thankful ako kasi ikaw yung dumating sa buhay ko.<br><br>
+    Simula nung nakilala kita, mas naging masaya yung days ko, mas naging motivated ako sa lahat ng ginagawa ko. Kahit pagod ako, kahit stress, pag nandiyan ka, gumagaan lahat. Yung simpleng messages mo, yung boses mo, yung care mo sa’kin, sobrang laking bagay na.<br><br>
+    Adi, thank you kasi pinili mo akong mahalin. Thank you kasi andiyan ka sa good days at bad days ko. I know im not perfect, pero tinanggap mo pa rin ako. Sobrang thankful ako sa love na binibigay mo araw-araw.<br><br>
+    Unexpected talaga lahat. Hindi kita hinanap, hindi kita inasahan. At ngayon, hindi ko na ma-imagine yung life ko na wala ka. Ikaw yung gusto kong kasama sa future ko, sa mga dreams ko, at sa lahat ng plans ko.<br><br>
+    Sa bawat tampuhan natin, mas lalo kitang naa-appreciate. Kasi imbes na sumuko, mas pinipili nating ayusin. Imbes na maglayo, mas pinipili nating mag-usap. Doon ko narealize na hindi lang kita mahal, pinipili rin kita araw-araw.<br><br>
+    Adi, Super love na love kita. Thank you sa lahat ng effort mo, sa time mo, at sa pagmamahal mo. Sobrang blessed ako na ikaw yung partner ko.<br><br>
+    I love you always, Adi.
+    </p>
+    <div class="heart">💐💐💐</div>
+  </div>
+</div>
+
+<!-- AUDIO FILE -->
+<audio id="bgMusic" src="for adi.mp3" loop></audio>
+
+<script>
+document.getElementById('playBtn').addEventListener('click', () => {
+  document.getElementById('page1').classList.remove('active');
+  document.getElementById('page2').classList.add('active');
+
+  // Play audio after click
+  const music = document.getElementById('bgMusic');
+  music.play();
+});
+</script>
+
+</body>
+</html>
